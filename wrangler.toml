@@ -1,0 +1,11 @@
+name = "resume-counter"
+main = "src/worker.js"
+compatibility_date = "2026-01-13"
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "my-db-name"
+database_id = "35c8f729-0e79-4a8c-b37f-a4dc2eac9522"
